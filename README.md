@@ -21,7 +21,7 @@ Requires Node 18 or newer. Always edit files in `src/`. `public/` is generated o
 | Header, footer, `<head>` | `src/partials/layout.html` |
 | Styles | `src/assets/css/styles.css` |
 | Map / station finder | `src/assets/js/locations.js` |
-| Photos | `src/assets/img/` (from Pexels, free for commercial use) |
+| Photos | `src/assets/img/` (from Pexels, free for commercial use; `efill-charger` and `ccs1-port` supplied by the client) |
 
 ## Adding a station
 
