@@ -72,9 +72,9 @@ Built in on every build:
 
 After launch, submit `https://<your-domain>/sitemap.xml` in Google Search Console and Bing Webmaster Tools.
 
-## Preview link (GitHub Pages)
+## Deploying (Netlify)
 
-Every push to `main` rebuilds and publishes a preview to GitHub Pages (`.github/workflows/deploy.yml`). The preview is built with `PREVIEW=1`, so search engines are told not to index it. When this becomes the live site on the real domain, remove `PREVIEW` and `BASE_PATH` from the workflow, or host it somewhere else.
+Netlify builds the site from `netlify.toml` (`node build.js`, publishing `public/`) on every push to `main`. While the site is on the temporary netlify.app address, it builds with `PREVIEW=1`, so search engines are told not to index it. Once the real domain is connected, delete the `PREVIEW` line in `netlify.toml` and check that `url` in `src/site.json` matches the domain.
 
 ## Hosting
 
