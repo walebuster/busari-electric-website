@@ -1,6 +1,6 @@
 # Netlify builds the site from this repo on every push to main.
 [build]
-  command = "node build.js"
+  command = "npm run build"
   publish = "public"
 
 [build.environment]
@@ -8,4 +8,3 @@
   # Keeps search engines out while the site is on the temporary netlify.app address.
   # Delete this line once the real domain is connected, so Google can index the site.
   PREVIEW = "1"
-
