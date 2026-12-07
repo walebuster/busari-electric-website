@@ -74,7 +74,7 @@ After launch, submit `https://<your-domain>/sitemap.xml` in Google Search Consol
 
 ## Deploying (Netlify)
 
-Netlify builds the site from `netlify.toml` (`node build.js`, publishing `public/`) on every push to `main`. While the site is on the temporary netlify.app address, it builds with `PREVIEW=1`, so search engines are told not to index it. Once the real domain is connected, delete the `PREVIEW` line in `netlify.toml` and check that `url` in `src/site.json` matches the domain.
+Netlify builds the site from `netlify.toml` (`npm run build`, publishing `public/`) on every push to `main`. While the site is on the temporary netlify.app address, it builds with `PREVIEW=1`, so search engines are told not to index it. Once the real domain is connected, delete the `PREVIEW` line in `netlify.toml` and check that `url` in `src/site.json` matches the domain.
 
 ## Hosting
 
