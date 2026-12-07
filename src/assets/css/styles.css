@@ -192,7 +192,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
 /* ---------- hero ---------- */
 .hero { position: relative; background: var(--ink); }
 .hero-photo { position: relative; height: 300px; overflow: hidden; }
-.hero-photo img { width: 100%; height: 100%; object-fit: cover; object-position: 62% 40%; }
+.hero-photo img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 45%; }
 .hero-inner { position: relative; padding-bottom: 40px; }
 .hero .sign { margin-top: -56px; box-shadow: 0 24px 48px rgba(4, 10, 6, .35); }
 .hero h1 { font-size: clamp(2.25rem, 1.5rem + 3.6vw, 4.125rem); margin-bottom: .35em; max-width: 13ch; }
@@ -252,6 +252,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .split { display: grid; gap: 32px; align-items: center; }
 .split-media { position: relative; border-radius: var(--radius); overflow: hidden; aspect-ratio: 4 / 3; background: var(--line); }
 .split-media img { width: 100%; height: 100%; object-fit: cover; }
+.photo-credit { position: absolute; right: 8px; bottom: 8px; padding: 2px 8px; border-radius: 4px; background: rgba(0,0,0,.55); color: #fff; font-size: .75rem; text-decoration: none; }
 @media (min-width: 900px) {
   .split { grid-template-columns: 1fr 1fr; gap: 72px; }
   .split-reverse .split-media { order: 2; }
